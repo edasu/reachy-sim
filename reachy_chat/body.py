@@ -52,7 +52,7 @@ GESTURES = {
     # While you talk: small "mm-hm" moves
     "listen_nod": (0.5, lambda u: dict(pitch=5 * math.sin(math.pi * u), right=0.15 * math.sin(2 * math.pi * u))),
     "listen_tilt": (0.9, lambda u: dict(roll=6 * math.sin(math.pi * u), left=-0.15 * math.sin(2 * math.pi * u))),
-    # Turns to the audience (e.g. your supervisors), waves its antennas, then turns back to you
+    # Turns to the audience, waves its antennas, then turns back to you
     "greet": (3.5, lambda u: dict(body_yaw=0.9 * math.sin(math.pi * ease(u)), pitch=-6 * math.sin(math.pi * u),
                                   right=0.5 * wave(u, 0.15) * math.sin(math.pi * u),
                                   left=-0.5 * wave(u, 0.15) * math.sin(math.pi * u))),
